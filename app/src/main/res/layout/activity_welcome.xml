@@ -7,15 +7,29 @@
     android:layout_height="match_parent"
     tools:context=".WelcomeActivity">
 
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/back_ground"
+        android:scaleType="centerCrop"
+        />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/home_overlay" />
+
+
     <TextView
         android:id="@+id/textView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="130dp"
-        android:fontFamily="casual"
+        android:fontFamily="serif"
         android:text="sell, borrow read and grow!"
-        android:textAppearance="@style/TextAppearance.AppCompat.Large"
         android:textColor="#2457A6"
+        android:textSize="25sp"
+        android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -25,11 +39,12 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="20dp"
-        android:fontFamily="casual"
+        android:fontFamily="serif"
         android:text="Explore the world of books and magazines "
-        android:textAppearance="@style/TextAppearance.AppCompat.Small"
-        android:textColorLink="#43B147"
+        android:textColor="#F0F0F0"
         android:textSize="10sp"
+        android:gravity="center"
+        android:lineSpacingExtra="5dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/textView" />
@@ -41,7 +56,7 @@
         android:layout_marginStart="70dp"
         android:layout_marginTop="50dp"
         android:backgroundTint="#2457A6"
-        android:fontFamily="casual"
+        android:fontFamily="serif"
         android:text="Sign in"
         android:textColorLink="#1E6220"
         app:layout_constraintStart_toStartOf="parent"
@@ -54,7 +69,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="50dp"
         android:backgroundTint="#2457A6"
-        android:fontFamily="casual"
+        android:fontFamily="serif"
         android:text="Sign up"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@+id/btn1"
