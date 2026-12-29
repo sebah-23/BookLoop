@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reg_heading">መጽሐፍዎን ይመዝግቡ</string>
+    <string name="reg_subtitle">መጽሐፍዎን ለBookLoop ማህበረሰብ ያጋሩ።</string>
+    <string name="reg_cover">የመጽሐፉ ሽፋን</string>
+    <string name="reg_choose_image">ምስል ይምረጡ</string>
+    <string name="reg_choose_image_old">ምስል ይምረጡ (የድሮ ዘዴ)</string>
+    <string name="reg_title">የመጽሐፉ ርዕስ</string>
+    <string name="reg_title_hint">የመጽሐፉን ርዕስ ያስገቡ</string>
+    <string name="reg_category">የመጽሐፉ ምድብ</string>
+    <string name="reg_condition">የመጽሐፉ ሁኔታ</string>
+    <string name="reg_new">አዲስ</string>
+    <string name="reg_used">ያገለገለ</string>
+    <string name="reg_sharing">የማጋሪያ ዓይነት</string>
+    <string name="reg_lending">ማዋስ</string>
+    <string name="reg_exchange">መለዋወጥ</string>
+    <string name="reg_description">የመጽሐፉ መግለጫ</string>
+    <string name="reg_description_hint">ስለ መጽሐፍዎ ይጻፉ...</string>
+    <string name="reg_available">የሚገኝበት ቀን</string>
+    <string name="reg_select_date">ቀን ይምረጡ</string>
+    <string name="reg_agreement">በBookLoop የማጋሪያ ደንቦች እስማማለሁ።</string>
+    <string name="reg_button">መጽሐፍ መዝግብ</string>
+    <string name="reg_more">ተጨማሪ</string>
+    <string name="msg_title_required">እባክዎ የመጽሐፉን ርዕስ ያስገቡ</string>
+    <string name="msg_complete_fields">እባክዎ ሁሉንም ቦታዎች ይሙሉ</string>
+    <string name="msg_registered">መጽሐፉ ተመዝግቧል!</string>
+    <string name="home_welcome_default">ወደ BOOKLOOP እንኳን ደህና መጡ</string>
+    <string name="cab_select_all">ሁሉንም ምረጥ</string>
+    <string name="home_welcome">%1$s፣ ወደ BookLoop እንኳን ደህና መጡ!</string>
+    <string name="home_headline">እያንዳንዱ መጽሐፍ ታሪክ አለው።\nየእርስዎን ዛሬ ያግኙ።</string>
+    <string name="home_intro">ከአንባቢያን ማህበረሰብ ጋር መጽሐፍትን ያግኙ፣ ያጋሩ እና ይለዋወጡ።</string>
+    <string name="home_button">መጽሐፍዎን ይመዝግቡ</string>
+    <string name="menu_theme_title">ገጽታ</string>
+    <string name="menu_language_title">ቋንቋ</string>
+    <string name="menu_logout_title">ውጣ</string>
+    <string name="nav_home_title">መነሻ</string>
+    <string name="nav_register_title">መዝግብ</string>
+    <string name="nav_my_book_title">መጽሐፌ</string>
+    <string name="nav_categories_title">ምድቦች</string>
+    <string name="context_view">ተመልከት</string>
+    <string name="context_delete">ሰርዝ</string>
+    <string name="popup_clear_form">ቅጹን አጽዳ</string>
+    <string name="popup_clear_image">ምስሉን አጽዳ</string>
+    <string-array name="reg_categories">
+        <item>ምድብ ይምረጡ</item>
+        <item>ኮምፒውተር ሳይንስ</item>
+        <item>ንግድ</item>
+        <item>ታሪክ</item>
+        <item>ትምህርት</item>
+        <item>ሌላ</item>
+    </string-array>
+</resources>
